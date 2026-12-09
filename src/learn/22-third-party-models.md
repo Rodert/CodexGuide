@@ -1,10 +1,15 @@
 ---
 title: DeepSeek 与第三方模型
+description: 判断第三方模型能否接入 Codex 的关键是 Responses API 协议，并说明 DeepSeek 官方接口的现状与可行路径。
 ---
 
 # DeepSeek 与第三方模型
 
-![第三方模型接入先看协议示意图](/images/learn/22-third-party-models.svg)
+![第三方模型接入先看协议（金渐层猫讲解图）](/images/learn/22-third-party-models.svg)
+
+## 适合谁 / 前置
+
+适合想把 DeepSeek 或其他第三方模型接进 Codex 的读者。前置：先读完 [config.toml](./19-config-toml.md)，理解 provider、`base_url` 与 `env_key`。初次跟练的新手可以跳过本章，先用已经能正常工作的入口完成练习，不要为了换模型打乱入门节奏。
 
 先说结论：**能不能接入 Codex，取决于服务商是否提供 OpenAI Responses API 兼容接口，而不是「是否兼容 OpenAI」。**
 
@@ -32,11 +37,30 @@ Codex 自定义 provider 的 `wire_api` 目前只支持 `"responses"`（见 [con
 
 无论哪条路径，都先确认三件事：协议是否真的是 Responses、工具调用与流式是否完整、计费与数据去向是否清楚。「某服务支持兼容接口」不能单独证明它支持 Codex 的完整工作流程；模型调用、文件工具、云端任务和产品账户权限，也不能视为同一件事。
 
+![接入第三方前先核对三件事流程图（金渐层猫讲解图）](/images/learn/22-third-party-protocol-check.svg)
+
+## 接入前自查（完成检查）
+
+- [ ] 服务商文档明确写了 Responses API（不是只写「OpenAI 兼容」）。
+- [ ] 已确认流式输出与工具调用可用，并先在独立练习环境跑通一个只读小任务，再试一个小修改。
+- [ ] 密钥只放在环境变量里，配置写在用户级 `~/.codex/config.toml`，没有提交到仓库。
+- [ ] 已确认数据会发给谁、如何计费；公司或客户项目另行取得许可。
+
+**预期结果：** 练习环境里能完成「只读解释 + 小修改 + 说明验证」全流程，才算接入可用；只能聊天、不能调用文件工具的，不算完整接入。
+
 ## 安全提醒
 
 - 第三方接入会把你的代码上下文发给该服务商，先确认其数据政策，不要把公司或客户项目直接接过去。
 - 密钥只放环境变量；不要把含密钥的配置提交到仓库。
 - 初次跟练继续使用已经能正常工作的入口即可，不要为了换模型打乱入门练习。
+
+## 常见问题
+
+**把 DeepSeek 的 base_url 和密钥填进 config.toml 为什么报错？** 因为协议对不上：Codex 发 Responses 格式请求，DeepSeek 官方接口是 Chat Completions / Anthropic 格式。改地址和密钥解决不了协议差异，需要 Responses 接口的服务商或协议转换层。
+
+**某中转服务说「支持 Codex」，可以直接用吗？** 先按上面的自查清单核对：协议、工具调用、数据去向、计费，并在练习环境验证。宣传语不能代替验证。
+
+**本地模型效果不好是配置错了吗？** 不一定。本地模型效果取决于本机硬件和所选模型；先用只读小任务判断它是否适合你的任务，再决定是否投入。
 
 ## 参考资料
 
@@ -46,4 +70,10 @@ Codex 自定义 provider 的 `wire_api` 目前只支持 `"responses"`（见 [con
 
 > 最后核对：2026-12-09。DeepSeek 接口形态以其官方文档为准；若官方后续增加 Responses 接口，本章结论需要更新。
 
-先继续学习 [Skills](./23-skills.md)。
+## 下一步
+
+继续学习 [Skills](./23-skills.md)。
+
+## 本章总结
+
+![DeepSeek 与第三方模型本章总结图（金渐层猫）](/images/learn/22-third-party-models-summary.svg)

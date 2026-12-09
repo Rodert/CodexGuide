@@ -1,56 +1,34 @@
 # CodexGuide
 
-面向中文初学者的 Codex 使用教程网站。内容从安装、登录和第一个任务开始，逐步覆盖 App、CLI、VS Code、权限、项目规则、Skills、Plugins、MCP 与常见实战场景。
+**English** · [简体中文](./README.zh-CN.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [Français](./README.fr.md) · [Español](./README.es.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [한국어](./README.ko.md) · [Italiano](./README.it.md) · [العربية](./README.ar.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Tiếng Việt](./README.vi.md)
 
-## 本地运行
+A Codex tutorial website for Chinese-speaking beginners. It starts with installation, sign-in and your first task, then gradually covers the app, CLI, VS Code, permissions, project rules, Skills, Plugins, MCP and common hands-on scenarios. The tutorial itself is written in Simplified Chinese.
 
-本项目使用 [VuePress](https://v2.vuepress.vuejs.org/) 和 pnpm。请先安装 Node.js 与 pnpm，然后执行：
+**Read online：[https://codex-zh.net/](https://codex-zh.net/)**
 
-```bash
-pnpm install
-pnpm dev
-```
+## What's inside
 
-开发服务器启动后，终端会输出本地访问地址。
+- **Getting started** — what Codex is, plans, choosing a surface, installation, your first task, permissions
+- **Surfaces & projects** — CLI, VS Code, Cloud, projects and workspaces
+- **Advanced features** — AGENTS.md, config.toml, models, Skills, Plugins, MCP, sandbox, subagents, hooks, worktrees, automation
+- **Hands-on** — build a webpage, fix bugs, read a codebase, code review, repair CI
+- **Templates** — copy-and-fill prompts for common tasks
+- **Troubleshooting** — install, permissions, CLI, VS Code, MCP and recovery
+- **Reference** — changelog, official sources, glossary, resources
 
-## 构建站点
+## Highlights
 
-```bash
-pnpm build
-```
+- 57 chapters grouped for beginners, each with hands-on steps and completion checks
+- Downloadable practice packs (a personal webpage and a JavaScript exercise)
+- Illustrated explanations with a golden-shaded cat mascot, plus a summary card at the end of every chapter
+- Time-sensitive facts checked against official documentation, with verification dates
 
-构建产物位于 `src/.vuepress/dist/`。如需清除 VuePress 缓存并重新启动开发服务器，执行：
+## Contributing & feedback
 
-```bash
-pnpm clean
-```
+Found an error or an outdated step? Please open an issue or a pull request. When reporting a problem, include the chapter, what you expected, and what actually happened.
 
-## Cloudflare Pages 部署
+## Disclaimer
 
-在 Cloudflare Pages 中连接仓库后，使用以下构建设置：
+This is an unofficial tutorial and is not affiliated with OpenAI. Codex, ChatGPT and related names belong to their respective owners. Product features, plans and pricing change over time — always check the official documentation.
 
-- 构建命令：`pnpm build`
-- 构建输出目录：`src/.vuepress/dist`
-
-每次 push 都会触发 Cloudflare Pages 构建。构建开始时会自动生成 `sitemap.html`、标准的 `sitemap.xml` 与 `robots.txt`，新文章会自动收录到地图中并随部署上线。
-
-## 项目结构
-
-```text
-src/
-  README.md             站点首页
-  learn/                教程文章
-  .vuepress/
-    config.ts           VuePress 配置
-    navbar.ts           顶部导航
-    sidebar.ts          教程侧边栏顺序
-    public/images/      站点图片
-CONTENT_GUIDE.md        文章图片与截图规范
-```
-
-## 更新内容
-
-- 新文章放在 `src/learn/`，并在 `src/.vuepress/sidebar.ts` 中登记，确保可从侧边栏访问。
-- 涉及模型、套餐、功能范围或安全策略时，请核对官方资料，并在文章中标明核对日期。
-- 图片放在 `src/.vuepress/public/images/`，通过 `/images/...` 路径引用；截图命名与补图规则见 [CONTENT_GUIDE.md](./CONTENT_GUIDE.md)。
-- 提交前运行 `pnpm build`，确认链接、配置和文档语法可正常生成站点。
+For local development and deployment, see [DEPLOYMENT.md](./DEPLOYMENT.md).

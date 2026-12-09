@@ -1,46 +1,100 @@
 ---
 title: Rules 与 Hooks
+description: 区分项目说明、命令规则（Rules）和生命周期 Hooks，含可复制的规则与 Hook 配置示例和信任审查。
 ---
 
 # Rules 与 Hooks
 
-![Rules 与 Hooks示意图](/images/learn/29-hooks.svg)
+![Rules 与 Hooks（金渐层猫讲解图）](/images/learn/29-hooks.svg)
 
-Rules 和 Hooks 都与约束工作流程有关，但作用不同。先分清“给 AI 的说明”和“由程序执行的机制”，才不会把一句要求误当成技术保障。
+Rules 和 Hooks 都是「由程序执行的约束」，和写给 AI 看的说明不同。先分清三层，才不会把一句要求误当成技术保障。
 
-## 三种约束怎么区分
+**适合谁 / 前置：** 想让某类命令总是先审批/被禁止（Rules），或想在会话、工具调用等时机自动跑检查脚本（Hooks）的人。两者都偏进阶：先把检查做成能手工运行的命令，再考虑自动化触发。
 
 | 方式 | 作用 | 例子 |
 | --- | --- | --- |
-| 项目说明 | 告诉 Agent 应怎样工作 | AGENTS.md 中要求修改后测试 |
-| 执行规则 | 按工具支持的规则判断命令 | 对某类操作要求审批或拒绝 |
-| Hook | 在指定事件发生时运行程序 | 在受支持事件后执行检查 |
+| 项目说明 | 告诉 Agent 应怎样工作 | [AGENTS.md](./18-agents-md.md) 要求修改后测试 |
+| Rules（命令规则） | 控制哪些命令可在沙盒外运行 | 某命令前缀一律先审批或禁止 |
+| Hooks | 在生命周期事件发生时运行脚本 | 工具执行前检查、一轮结束时验证 |
 
-不同工具对 Rules 的叫法并不统一。不要把其他编辑器的规则文件直接改名，就认为 Codex 一定能识别。
+## Rules：给命令前缀定规矩
 
-## 先把检查做成普通命令
-
-假设想在修改后检查格式，先确认项目已有的格式检查命令可以手工运行。只有它在正常环境中工作，才考虑由 Hook 触发。
-
-可以下载 [JavaScript 练习包](/examples/js-practice.zip)，解压并准备 Node.js 22 或更高版本，在该目录的终端运行 `npm run check`。正常退出表示这次语法检查通过，但不代表业务行为正确；再运行 `npm test` 检查已编写的用例。
-
-先记住这两条命令分别检查什么。将它们接到 Hook 上，是后续需要核对事件与配置的独立步骤；本轮不要把“命令跑通”记成“Hook 已启用”。
-
-下面只是流程示意，不是可复制的配置：
+Rules 控制 Codex 哪些命令可以在沙盒外运行（该功能仍属实验性，可能变化）。在配置层旁的 `rules/` 文件夹里建 `.rules` 文件，例如用户级 `~/.codex/rules/default.rules`；项目级 `<repo>/.codex/rules/` 仅在项目受信任时加载。写进文件的内容示例——`gh pr view` 开头的命令每次先审批：
 
 ```text
-受支持的事件发生
-→ 运行项目检查程序
-→ 读取退出状态和输出
-→ 按该事件支持的方式继续、提示或阻止
+prefix_rule(
+    pattern = ["gh", "pr", "view"],
+    decision = "prompt",
+    justification = "查看 PR 前先确认",
+    match = ["gh pr view 7888"],
+    not_match = ["gh pr --repo openai/codex view 7888"],
+)
 ```
 
-Hook 能触发哪些事件、是否能够阻断动作，取决于实际实现。不能假设所有 Hook 都像提交前检查一样工作。
+- `pattern`：要匹配的命令前缀（逐个参数精确匹配）。
+- `decision`：`allow`（沙盒外直接运行，不询问）、`prompt`（每次先审批）、`forbidden`（直接禁止）。多条规则命中时取最严格的。
+- `match` / `not_match`：加载时自检的例子，防止规则写错。
 
-## 新手从哪里开始
+保存后重启 Codex 生效。写完先在终端自测（这是终端命令）：
 
-先在 `AGENTS.md` 写清流程，再把重复检查整理成独立命令。需要自动触发时，核对当前版本的事件、配置和失败处理方式，然后在练习项目测试。
+```bash
+codex execpolicy check --pretty --rules ~/.codex/rules/default.rules -- gh pr view 7888
+```
 
-不要把密钥写进脚本，也不要把自动删除或上传作为第一个 Hook 练习。本节暂不提供未经核对的 Hook 配置字段。
+**预期结果：** 输出 JSON 显示最严格决定（本例应为 `prompt`）和命中的规则。对不上就先改规则，不要直接投入使用。注意 `allow` 是放宽权限：前缀写得越宽，放行的命令越多，新手从 `prompt` 开始。
 
-参考：[Codex 高级配置](https://developers.openai.com/codex/config-advanced/)。下一节：[Worktrees](./30-worktrees.md)。
+## Hooks：在事件发生时跑脚本
+
+![Hooks 触发时机示例（金渐层猫讲解图）](/images/learn/29-hooks-events.svg)
+
+Hooks 在会话生命周期节点运行你的脚本或 MCP 工具，例如 `SessionStart`（会话开始）、`PreToolUse`（工具执行前）、`PostToolUse`（工具执行后）、`Stop`（一轮结束）。配置文件放 `~/.codex/hooks.json`（用户级）或受信任项目的 `.codex/hooks.json`，也可以在 `config.toml` 里内联 `[hooks]`；同一层两种写法不要混用。
+
+最小示例（写进 `hooks.json`）：会话开始时跑一个本地脚本。脚本路径换成你自己的，且先手工运行确认它能正常工作：
+
+```json
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.codex/hooks/session_start.py",
+            "statusMessage": "加载会话备注"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+## 信任审查：写了不等于会跑
+
+
+非托管 Hook 运行前必须经你审查并信任：Codex 按 Hook 定义的哈希记录信任，新增或改动后会被标记待审并跳过。在 CLI 输入 `/hooks` 可以查看来源、审查、信任或禁用单个 Hook。项目级 Hook 还要求项目 `.codex/` 层受信任。
+
+多个来源命中的 Hook 都会运行；同一事件的多个命令 Hook 并发启动，一个 Hook 不能阻止另一个启动。所以 Hook 是护栏，不是完整的强制边界。
+
+## 动手顺序与常见问题
+
+1. 先在 AGENTS.md 写清流程，再把重复检查整理成独立命令并手工跑通。例如下载 [JavaScript 练习包](/examples/js-practice.zip)，在该目录终端运行 `npm run check` 和 `npm test`，分清各自检查什么。
+2. 命令稳定后，再按上面示例接 Rules 或 Hook，在练习项目验证。
+3. **Hook 没触发？** 查：文件位置对不对、项目是否受信任、是否已在 `/hooks` 里信任当前版本、事件名和 `matcher` 是否匹配。
+4. 不要把密钥写进脚本，也不要把自动删除或上传作为第一个 Hook 练习。
+
+## 完成检查与下一步
+
+你能区分说明、Rules、Hooks 三层，并能用 `codex execpolicy check` 或 `/hooks` 验证自己写的规则/Hook 是否生效。下一节：[Worktrees](./30-worktrees.md)。
+
+## 参考资料
+
+- [Rules（官方）](https://learn.chatgpt.com/docs/agent-configuration/rules)
+- [Hooks（官方）](https://learn.chatgpt.com/codex/hooks)
+
+> 最后核对：2026-12-09。事件与字段以官方文档为准。
+
+## 本章总结
+
+![Rules 与 Hooks本章总结图（金渐层猫）](/images/learn/29-hooks-summary.svg)
