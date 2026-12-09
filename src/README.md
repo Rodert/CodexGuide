@@ -7,9 +7,6 @@ actions:
   - text: 从新手入门开始
     link: /learn/
     type: primary
-  - text: AI Token
-    link: https://chongplus.plus/
-    type: default
   # 暂时隐藏注册优惠入口，需要时取消以下注释。
   # - text: 注册领取 5 美元
   #   link: https://api.chongplus.plus/
@@ -38,4 +35,6 @@ features:
 
 ::: info 推荐站点
 [AI 在线画图](https://app.codex-zh.com/)：用于生成插图、产品图和页面配图。
+
+[AI Token](https://chongplus.plus/)：获取 AI 模型 Token，接入 Codex 等工具使用。
 :::
