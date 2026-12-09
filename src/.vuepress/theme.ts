@@ -9,9 +9,8 @@ export default hopeTheme({
   footer:
     'CodexGuide | 面向小白的 Codex 中文使用教程 | <a href="https://codex-zh.net/">codex-zh.net</a> | <a href="/sitemap.xml">网站地图</a>',
   displayFooter: true,
-  repo: "https://github.com/Rodert/CodexGuide",
-  editLink: true,
-  editLinkText: "在 GitHub 上编辑此页",
+  repo: "https://github.com/",
+  editLink: false,
   plugins: {
     slimsearch: true,
   },
