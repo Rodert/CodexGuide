@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-label="上下文跑偏时重新对齐">
+<rect width="960" height="360" fill="#fafaf9"/>
+<text x="48" y="58" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="30" font-weight="700" fill="#1c1917">上下文跑偏时重新对齐</text>
+<rect x="48" y="76" width="72" height="5" rx="2.5" fill="#b45309"/>
+<rect x="48" y="128" width="192" height="140" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="82" cy="164" r="16" fill="#b45309"/><text x="82" y="170" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#fffdfa">1</text>
+<text x="68" y="212" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="21" font-weight="700" fill="#1c1917">说清现状</text>
+<text x="68" y="252" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="16" fill="#78716c">目标与进度</text>
+<path d="M 246 198 L 266 198" stroke="#b45309" stroke-width="3"/><path d="M 260 190 L 270 198 L 260 206" fill="none" stroke="#b45309" stroke-width="3"/>
+<rect x="272" y="128" width="192" height="140" rx="14" fill="#fffdfa" stroke="#e7e5e4" stroke-width="2"/>
+<circle cx="306" cy="164" r="16" fill="#b45309"/><text x="306" y="170" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#fffdfa">2</text>
+<text x="292" y="212" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="21" font-weight="700" fill="#1c1917">停止重复</text>
+<text x="292" y="252" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="16" fill="#78716c">别原地打转</text>
+<path d="M 470 198 L 490 198" stroke="#b45309" stroke-width="3"/><path d="M 484 190 L 494 198 L 484 206" fill="none" stroke="#b45309" stroke-width="3"/>
+<rect x="496" y="128" width="192" height="140" rx="14" fill="#fffdfa" stroke="#e7e5e4" stroke-width="2"/>
+<circle cx="530" cy="164" r="16" fill="#b45309"/><text x="530" y="170" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#fffdfa">3</text>
+<text x="516" y="212" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="21" font-weight="700" fill="#1c1917">一条消息对齐</text>
+<text x="516" y="252" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="16" fill="#78716c">重新定范围</text>
+<path d="M 694 198 L 714 198" stroke="#b45309" stroke-width="3"/><path d="M 708 190 L 718 198 L 708 206" fill="none" stroke="#b45309" stroke-width="3"/>
+<rect x="720" y="128" width="192" height="140" rx="14" fill="#fffdfa" stroke="#e7e5e4" stroke-width="2"/>
+<circle cx="754" cy="164" r="16" fill="#b45309"/><text x="754" y="170" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#fffdfa">4</text>
+<text x="740" y="212" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="21" font-weight="700" fill="#1c1917">换任务交接</text>
+<text x="740" y="252" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="16" fill="#78716c">保存摘要</text>
+<text x="48" y="322" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="15" fill="#78716c">CodexGuide 示意图 · 配合正文阅读</text></svg>

@@ -4,6 +4,8 @@ title: 安装桌面 App
 
 # 安装桌面 App
 
+![安装桌面 App示意图](/images/learn/05-install.svg)
+
 ## 适合谁
 
 已经准备好练习文件夹，现在需要进入 Codex 桌面 App 的读者。
@@ -34,3 +36,7 @@ title: 安装桌面 App
 ## 下一步
 
 继续阅读：[桌面 App 界面](./06-app-overview.md)。
+
+::: tip 时效说明
+本章涉及模型、套餐或功能范围等会变化的信息，未逐项标注核对日期；使用前请以[官方资料索引](./57-official-sources.md)中的官方页面为准。
+:::

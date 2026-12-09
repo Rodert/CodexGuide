@@ -17,13 +17,13 @@ actions:
 features:
   - title: 新手入门
     details: 从安装、登录到完成第一个任务，按步骤跟着做即可。
-    link: /learn/
+    link: /learn/#新手入门
   - title: 功能大全
     details: 按 App、CLI、规则、扩展、权限和自动化查找需要的功能。
-    link: /learn/
+    link: /learn/#进阶功能
   - title: 常见问题
     details: 遇到安装、权限、项目或命令问题时，从症状开始排查。
-    link: /learn/
+    link: /learn/#问题排查
 ---
 
 教程网址：[https://codex-zh.net/](https://codex-zh.net/)

@@ -4,6 +4,8 @@ title: MCP
 
 # MCP
 
+![MCP 三个角色示意图](/images/learn/25-mcp.svg)
+
 MCP 是 Model Context Protocol，中文通常叫模型上下文协议。你可以把它理解为一套连接约定，让 AI 工具能通过统一方式访问外部能力。
 
 例如，某个 MCP 服务可以提供文档查询，另一个可以查询开发数据库。能做什么取决于服务实际提供的工具和权限，并不是接入 MCP 后就拥有所有能力。
@@ -39,3 +41,7 @@ MCP 不等于模型，也不替代 Skill。Skill 说明工作方法，MCP 提供
 需要访问数据库时，先用测试环境和最小权限账户。服务地址、启动方式和认证参数各不相同，不要照抄其他服务的配置。
 
 官方配置入口：[Codex MCP](https://developers.openai.com/codex/mcp/)。下一节：[Apps 与连接器](./26-apps-connectors.md)。
+
+::: tip 时效说明
+本章涉及模型、套餐或功能范围等会变化的信息，未逐项标注核对日期；使用前请以[官方资料索引](./57-official-sources.md)中的官方页面为准。
+:::

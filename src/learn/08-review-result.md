@@ -4,6 +4,8 @@ title: 检查任务结果
 
 # 检查任务结果
 
+![检查任务结果示意图](/images/learn/08-review-result.svg)
+
 ## 适合谁
 
 已经让 Codex 完成任务，想确认它是否真的完成正确的修改的读者。

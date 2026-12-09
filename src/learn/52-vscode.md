@@ -4,6 +4,8 @@ title: VS Code 问题
 
 # VS Code 问题
 
+![VS Code 问题排查示意图](/images/learn/52-vscode.svg)
+
 编辑器中的问题先检查扩展、工作区和运行环境。尤其在远程 SSH、容器或子系统中，编辑器界面和项目命令可能不在同一台主机上运行。
 
 ## 看不到 Codex 入口

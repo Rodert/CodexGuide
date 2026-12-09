@@ -4,6 +4,8 @@ title: Plugins
 
 # Plugins
 
+![Plugins 使用前看什么示意图](/images/learn/24-plugins.svg)
+
 Plugin（插件）是一种打包和分发能力的方式。可以把 Skill 想成一道菜的做法，插件则像一个工具包：里面可能有多个 Skill、工具配置和配套资源。
 
 ## 插件、Skill 和 MCP 的关系
@@ -35,3 +37,7 @@ Plugin（插件）是一种打包和分发能力的方式。可以把 Skill 想�
 **完成检查：** 你能说清这个插件增加了什么，以及它是否还需要外部服务或凭证。
 
 参考：[Codex 官方文档](https://developers.openai.com/codex/)。下一节：[MCP](./25-mcp.md)。
+
+::: tip 时效说明
+本章涉及模型、套餐或功能范围等会变化的信息，未逐项标注核对日期；使用前请以[官方资料索引](./57-official-sources.md)中的官方页面为准。
+:::

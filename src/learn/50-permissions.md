@@ -4,6 +4,8 @@ title: 权限与沙盒问题
 
 # 权限与沙盒问题
 
+![权限问题四层分开看示意图](/images/learn/50-permissions.svg)
+
 遇到 `Permission denied`、只读文件或网络拒绝时，先找出失败动作和约束来源。权限报错不是统一的“Codex 没有权限”。
 
 ## 四种情况分别看

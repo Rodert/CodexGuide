@@ -4,6 +4,8 @@ title: Worktrees
 
 # Worktrees
 
+![Worktrees 隔离什么示意图](/images/learn/30-worktrees.svg)
+
 Git worktree 让同一个仓库拥有多个工作目录。例如，一个目录修 Bug，另一个目录尝试新布局；各自可以处于不同分支，不必反复切换同一个目录。
 
 如果还不熟悉 Git，先读 [Git 与 GitHub](./31-git-github.md)。本节命令适用于已经有提交的 Git 仓库，普通空文件夹不能直接使用。

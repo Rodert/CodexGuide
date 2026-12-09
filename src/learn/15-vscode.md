@@ -4,6 +4,8 @@ title: VS Code 中使用 Codex
 
 # VS Code 中使用 Codex
 
+![在 VS Code 里用 Codex示意图](/images/learn/15-vscode.svg)
+
 ## 适合谁
 
 主要在 VS Code 中阅读和修改代码，希望在编辑器里完成 Codex 工作流的读者。
@@ -67,3 +69,7 @@ VS Code 的优势是项目文件、正在编辑的代码和改动对比都在同
 ## 参考资料
 
 - [OpenAI Codex 文档](https://developers.openai.com/codex/)
+
+::: tip 时效说明
+本章涉及模型、套餐或功能范围等会变化的信息，未逐项标注核对日期；使用前请以[官方资料索引](./57-official-sources.md)中的官方页面为准。
+:::

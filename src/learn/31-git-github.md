@@ -4,6 +4,8 @@ title: Git 与 GitHub
 
 # Git 与 GitHub
 
+![Git 与 GitHub 四个词示意图](/images/learn/31-git-github.svg)
+
 Git 用于记录文件版本，GitHub 是托管仓库和协作的平台。先在本地保存版本，再决定是否上传；二者不是同一个操作。
 
 ## 先记住四个词

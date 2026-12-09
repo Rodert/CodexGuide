@@ -4,6 +4,8 @@ title: 订阅与计费
 
 # 订阅与计费
 
+![订阅与计费：先分清三件事示意图](/images/learn/02-pricing.svg)
+
 ## 适合谁
 
 准备开始使用 Codex，但还不清楚应该登录 ChatGPT、使用 API，还是考虑第三方方案的读者。
@@ -63,3 +65,7 @@ API 账户适合把模型能力接入程序、自动化脚本或 CI 流程的场
 
 - [OpenAI Codex 文档](https://developers.openai.com/codex/)
 - [ChatGPT 帮助中心](https://help.openai.com/)
+
+::: tip 时效说明
+本章涉及模型、套餐或功能范围等会变化的信息，未逐项标注核对日期；使用前请以[官方资料索引](./57-official-sources.md)中的官方页面为准。
+:::

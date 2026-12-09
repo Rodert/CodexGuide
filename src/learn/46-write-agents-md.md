@@ -4,6 +4,8 @@ title: AGENTS.md 模板
 
 # AGENTS.md 模板
 
+![AGENTS.md 模板结构示意图](/images/learn/46-write-agents-md.svg)
+
 下面是一份适合小项目的模板。把方括号替换为项目实际信息，删除不适用项，再保存到项目约定的位置。不要保留猜测的命令。
 
 ```markdown

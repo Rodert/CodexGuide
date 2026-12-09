@@ -4,6 +4,8 @@ title: 代码 Review 模板
 
 # 代码 Review 模板
 
+![Review 模板要点示意图](/images/learn/44-code-review-template.svg)
+
 这个模板用于检查已有改动，默认只读。先确定比较范围，否则 Codex 可能把整个项目的历史问题都列出来。
 
 ```text

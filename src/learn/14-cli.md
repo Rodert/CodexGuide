@@ -4,6 +4,8 @@ title: Codex CLI
 
 # Codex CLI
 
+![Codex CLI 基本节奏示意图](/images/learn/14-cli.svg)
+
 ## 适合谁
 
 日常会使用终端、需要在本地项目目录中工作，或希望后续接入脚本和自动化流程的读者。
@@ -85,3 +87,7 @@ Windows 可以从开始菜单打开终端或 PowerShell，macOS 可搜索“终�
 ## 参考资料
 
 - [OpenAI Codex 文档](https://developers.openai.com/codex/)
+
+::: tip 时效说明
+本章涉及模型、套餐或功能范围等会变化的信息，未逐项标注核对日期；使用前请以[官方资料索引](./57-official-sources.md)中的官方页面为准。
+:::

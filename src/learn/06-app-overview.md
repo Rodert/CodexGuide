@@ -4,6 +4,8 @@ title: 桌面 App 界面
 
 # 桌面 App 界面
 
+![桌面 App 界面分区示意图](/images/learn/06-app-overview.svg)
+
 ## 适合谁
 
 已经打开 Codex 桌面 App，但面对项目、对话和权限提示时还不知道它们分别负责什么的读者。

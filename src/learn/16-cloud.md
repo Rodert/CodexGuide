@@ -4,6 +4,8 @@ title: Codex Cloud
 
 # Codex Cloud
 
+![Codex Cloud 使用习惯示意图](/images/learn/16-cloud.svg)
+
 ## 适合谁
 
 已经理解本地任务基本流程，准备处理远程仓库、长时间任务或并行任务的读者。
@@ -56,3 +58,7 @@ Cloud 把任务放在远程环境中执行。它适合需要连接远程仓库�
 ## 参考资料
 
 - [OpenAI Codex 文档](https://developers.openai.com/codex/)
+
+::: tip 时效说明
+本章涉及模型、套餐或功能范围等会变化的信息，未逐项标注核对日期；使用前请以[官方资料索引](./57-official-sources.md)中的官方页面为准。
+:::

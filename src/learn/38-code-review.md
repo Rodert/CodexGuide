@@ -4,6 +4,8 @@ title: 用 Codex 做代码 Review
 
 # 用 Codex 做代码 Review
 
+![代码 Review 看什么示意图](/images/learn/38-code-review.svg)
+
 代码 Review 是审查一组改动是否引入问题。它和“把代码写得更好看”不同，首先关注功能错误、兼容性、数据影响和缺失验证。
 
 ## 先指定审查范围

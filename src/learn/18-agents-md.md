@@ -4,6 +4,8 @@ title: AGENTS.md
 
 # AGENTS.md
 
+![AGENTS.md 写什么示意图](/images/learn/18-agents-md.svg)
+
 同一个项目里，你可能会反复提醒 Codex：“用中文回复”“不要修改生成文件”“改完要运行测试”。这些长期有效的项目约定，可以写进 `AGENTS.md`。
 
 它是给编程 Agent 阅读的项目说明，不是程序代码，也不会因为写了“必须测试”就自动执行测试。

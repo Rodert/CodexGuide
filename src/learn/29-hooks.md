@@ -4,6 +4,8 @@ title: Rules 与 Hooks
 
 # Rules 与 Hooks
 
+![Rules 与 Hooks示意图](/images/learn/29-hooks.svg)
+
 Rules 和 Hooks 都与约束工作流程有关，但作用不同。先分清“给 AI 的说明”和“由程序执行的机制”，才不会把一句要求误当成技术保障。
 
 ## 三种约束怎么区分

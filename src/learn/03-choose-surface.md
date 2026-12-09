@@ -4,6 +4,8 @@ title: 选择使用方式
 
 # 选择使用方式
 
+![四个入口怎么选示意图](/images/learn/03-choose-surface.svg)
+
 ## 适合谁
 
 知道 Codex 可以从多个入口使用，但不知道第一次应该打开哪个入口的读者。
@@ -83,3 +85,7 @@ Cloud 适合把任务交给远程环境执行、跟进任务状态或处理与�
 ## 参考资料
 
 - [OpenAI Codex 文档](https://developers.openai.com/codex/)
+
+::: tip 时效说明
+本章涉及模型、套餐或功能范围等会变化的信息，未逐项标注核对日期；使用前请以[官方资料索引](./57-official-sources.md)中的官方页面为准。
+:::
