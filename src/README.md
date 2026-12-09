@@ -34,7 +34,7 @@ features:
 :::
 
 ::: info 推荐站点
-[AI 在线画图](https://app.codex-zh.com/)：用于生成插图、产品图和页面配图。
+[AI 在线画图](https://canvas.chongplus.plus/)：用于生成插图、产品图和页面配图。
 
 [AI Token](https://chongplus.plus/)：获取 AI 模型 Token，接入 Codex 等工具使用。
 :::
