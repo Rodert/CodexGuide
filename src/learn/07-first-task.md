@@ -5,7 +5,7 @@ description: 在练习目录里让 Codex 创建第一个个人介绍网页，并
 
 # 第一个任务
 
-![第一个任务（金渐层猫讲解图）](/images/learn/07-first-task.svg)
+![第一个任务（金渐层猫讲解图）](/images/learn/07-first-task-ai-a.svg)
 
 ## 适合谁
 
@@ -17,7 +17,7 @@ description: 在练习目录里让 Codex 创建第一个个人介绍网页，并
 
 ## 操作步骤
 
-![第一个任务的执行顺序（金渐层猫讲解图）](/images/learn/07-first-task-flow.svg)
+![第一个任务的执行顺序（金渐层猫讲解图）](/images/learn/07-first-task-ai-b.svg)
 
 1. 在 Codex 中创建项目，并选择 `codex-first-project` 作为工作目录。
 2. 复制下面代码框中的文字，粘贴到任务输入区并发送。不要把包围文字的三个反引号一起复制：

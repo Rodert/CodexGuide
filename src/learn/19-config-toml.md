@@ -5,8 +5,6 @@ description: 理解 config.toml 的位置、优先级与常用字段，安全地
 
 # config.toml
 
-![config.toml 配置层与优先级（金渐层猫讲解图）](/images/learn/19-config-toml.svg)
-
 ## 适合谁 / 前置
 
 适合已经能正常使用 Codex、想调整默认模型或权限行为的读者。前置：知道自己在用哪个入口（CLI 或 IDE 扩展）、能找到并备份配置文件。只是想让 Codex 遵守项目风格、使用指定测试命令的，先完成 [AGENTS.md](./18-agents-md.md)，不必为此修改工具配置。
@@ -22,7 +20,7 @@ description: 理解 config.toml 的位置、优先级与常用字段，安全地
 
 项目级配置只有在你**信任该项目**时才会被加载；标记为不信任的项目会跳过项目内 `.codex/` 层（包括配置、hooks 和 rules），用户级配置仍正常加载。
 
-![配置写在哪里对比图（金渐层猫讲解图）](/images/learn/19-config-where.svg)
+![配置放哪里：用户级默认与项目级覆盖、需先信任的等距微缩示意图（金渐层猫）](/images/learn/19-config-toml-ai-a.svg)
 
 ## 优先级
 
@@ -77,6 +75,8 @@ wire_api = "responses"
 - `wire_api`：协议类型，目前只支持 `"responses"`，即服务商必须提供 OpenAI Responses API 兼容接口；只提供 Chat Completions 接口的服务不能直接这样接入，详见 [DeepSeek 与第三方模型](./22-third-party-models.md)。
 
 注意：`model_provider`、`model_providers`、`openai_base_url` 等涉及凭据去向的字段，写在项目级 `.codex/config.toml` 里会被忽略并给出警告——这是为了防止克隆下来的仓库悄悄把你的请求改道到别的服务。provider 相关设置只能写在用户级配置里。
+
+![密钥别写死：只写变量名、密钥放环境、用户级配置的科普卡通示意图（金渐层猫）](/images/learn/19-config-toml-ai-b.svg)
 
 ## openai_base_url：只换地址不换服务商
 

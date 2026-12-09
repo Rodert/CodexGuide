@@ -5,8 +5,6 @@ description: 在终端中安装、启动 Codex CLI，进入项目目录完成第
 
 # Codex CLI
 
-![Codex CLI 基本节奏（金渐层猫讲解图）](/images/learn/14-cli.svg)
-
 ## 适合谁 / 前置
 
 适合愿意打开终端、在本地项目目录里工作，或以后想把 Codex 用进脚本的读者。前置只有三样：一个终端、一个练习目录或 Git 项目、能正常登录的 Codex 账号（或按官方说明准备的 API 密钥方式）。第一次不要拿最重要的生产项目练手，先用空目录或可回退的练习仓库。
@@ -15,7 +13,7 @@ description: 在终端中安装、启动 Codex CLI，进入项目目录完成第
 
 CLI 是在终端里使用 Codex 的方式：你进入一个项目目录，启动 `codex`，用自然语言说明任务，它在本地读取文件、做修改、运行你机器上已有的工具，你再检查改动和命令输出。它和桌面 App、VS Code 扩展是不同入口，安全习惯相同：确认目录、讲清范围、理解权限、检查结果。
 
-![CLI 从安装到第一个任务流程图（金渐层猫讲解图）](/images/learn/14-cli-flow.svg)
+![金渐层猫在微缩终端旁工作：进入项目目录、说明任务、本地改文件、检查结果](/images/learn/14-cli-ai-a.svg)
 
 <!-- MEDIA: screenshot | file: images/learn/14-cli-first-screen.png | capture: 终端中进入一个示例项目并启动 Codex 的初始界面，隐藏真实用户名、路径和仓库信息 -->
 
@@ -87,6 +85,8 @@ Windows 可从开始菜单打开终端或 PowerShell，macOS 可搜索「终端�
 ## 第四步：检查改动（完成检查）
 
 「Codex 说完成」不等于真的完成，逐项确认：
+
+![金渐层猫拿放大镜检查清单：看改动文件、刷新看预览、对照差异、运行测试](/images/learn/14-cli-ai-b.svg)
 
 - [ ] 它的总结里，修改文件只有预期那一个（本例为 `index.html`）。
 - [ ] 回浏览器重新打开或刷新 `index.html`，标题确实变了，其他内容没丢。

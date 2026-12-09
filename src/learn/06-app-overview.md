@@ -5,8 +5,6 @@ description: 认识桌面 App 的项目、对话、工作目录、任务输入�
 
 # 桌面 App 界面
 
-![桌面 App 界面分区（金渐层猫讲解图）](/images/learn/06-app-overview.svg)
-
 ## 适合谁
 
 已经打开 Codex 桌面 App，但面对项目、对话和权限提示时还不知道它们分别负责什么的读者。
@@ -27,7 +25,7 @@ description: 认识桌面 App 的项目、对话、工作目录、任务输入�
 
 第一次练习时，只需要创建一个项目或对话，并连接到前面准备的空文件夹。
 
-![项目与对话的区别（金渐层猫讲解图）](/images/learn/06-project-vs-chat.svg)
+![项目与对话：项目是工作台，对话做任务，换目标新建（金渐层猫贴纸图）](/images/learn/06-app-overview-ai-a.svg)
 
 ## 工作目录
 
@@ -54,6 +52,8 @@ description: 认识桌面 App 的项目、对话、工作目录、任务输入�
 - 你是否理解执行后会发生什么。
 
 不确定时可以先拒绝，并让它解释为什么需要这一步。第一次练习只允许在空练习目录中创建网页文件即可。
+
+![权限先看清：看文件范围、看执行命令、懂再确认、不懂先拒绝（金渐层猫四宫格漫画）](/images/learn/06-app-overview-ai-b.svg)
 
 <!-- MEDIA: screenshot | file: images/getting-started/06-permission-prompt.png | capture: 一次低风险文件写入或命令执行的权限提示，隐藏真实路径和敏感命令 -->
 

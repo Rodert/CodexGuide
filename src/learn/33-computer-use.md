@@ -5,7 +5,7 @@ description: 内置浏览器、已登录浏览器与 Computer Use 的区别和�
 
 # 浏览器与电脑操控
 
-![浏览器与电脑操控（金渐层猫讲解图）](/images/learn/33-computer-use.svg)
+![权限分四层：系统权限、应用审批、网站审批与沙盒审批（金渐层猫教授白板图）](/images/learn/33-computer-use-ai-a.svg)
 
 改好代码后还要看实际页面：HTML 里有按钮，不代表按钮看得见、点得到——它可能被遮挡、指向错误地址，或在手机宽度下跑出屏幕。所以网页任务最好同时检查文件和运行结果。
 
@@ -13,7 +13,7 @@ description: 内置浏览器、已登录浏览器与 Computer Use 的区别和�
 
 ## 三种方式怎么选
 
-![三种查看页面的方式（金渐层猫讲解图）](/images/learn/33-computer-surfaces.svg)
+![查看方式怎么选：内置浏览器、已登录浏览器、桌面操控与插件优先（金渐层猫等距微缩图）](/images/learn/33-computer-use-ai-b.svg)
 
 | 方式 | 适合 | 说明 |
 | --- | --- | --- |

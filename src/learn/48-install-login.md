@@ -5,11 +5,11 @@ description: 按安装、授权、回调、账户权限四个阶段定位 Codex 
 
 # 安装与登录问题
 
-![安装登录问题按阶段查（金渐层猫讲解图）](/images/learn/48-install-login.svg)
+![安装登录问题按阶段查（金渐层猫讲解图）](/images/learn/48-install-login-ai-a.svg)
 
 “登录不了”不是一个问题。先分清失败停在哪一阶段：安装包打不开、浏览器授权失败、授权后返回应用仍未登录，还是已登录但功能不可用。阶段不同，处理方法完全不同，不要用重装解决所有问题。
 
-![登录失败先定位阶段流程图（金渐层猫讲解图）](/images/learn/48-install-login-flow.svg)
+![登录失败先定位阶段流程图（金渐层猫讲解图）](/images/learn/48-install-login-ai-b.svg)
 
 ## 按症状排查
 

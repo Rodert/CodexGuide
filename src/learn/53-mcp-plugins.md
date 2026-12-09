@@ -5,11 +5,11 @@ description: MCP 或插件装了不能用时，按安装、加载、连接、授
 
 # MCP 与插件问题
 
-![MCP 与插件分层检查（金渐层猫讲解图）](/images/learn/53-mcp-plugins.svg)
+![MCP 五层定位：安装、加载、连接、授权、调用（金渐层猫手绘信息图）](/images/learn/53-mcp-plugins-ai-a.svg)
 
 “安装了但不能用”不一定是安装失败。按能力是否加载、服务是否启动、认证是否有效、调用是否成功的顺序检查，更容易定位。工具列表里出现了某项，只说明它被发现，不代表后面的层都成功。
 
-![MCP 按五层定位流程图（金渐层猫讲解图）](/images/learn/53-mcp-plugins-flow.svg)
+![最小任务验证：先做只读查询、一次只改一层、重试同一查询、不批量写入（金渐层猫思维导图）](/images/learn/53-mcp-plugins-ai-b.svg)
 
 ## 按症状排查
 

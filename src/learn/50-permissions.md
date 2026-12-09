@@ -5,13 +5,13 @@ description: 遇到 Permission denied 或网络拒绝时，先区分系统权限
 
 # 权限与沙盒问题
 
-![权限问题四层分开看（金渐层猫讲解图）](/images/learn/50-permissions.svg)
+![权限先分四层：系统权限、沙盒范围、等待审批与外部授权（金渐层猫教授白板图）](/images/learn/50-permissions-ai-a.svg)
 
 本章只解决一件事：**已经出现权限报错时，怎么定位是哪一层拦的、怎么恢复。** 权限模型本身怎么设计、日常怎么设置，看 [权限与安全](./10-permissions.md) 和 [沙盒与审批](./27-sandbox.md)；本章不重复讲概念，只讲出问题时的排查。
 
 遇到 `Permission denied`、只读文件或网络拒绝时，先找出失败动作和约束来源。权限报错不是统一的“Codex 没有权限”。
 
-![权限报错先分层流程图（金渐层猫讲解图）](/images/learn/50-permissions-flow.svg)
+![最小范围修复：先纠正路径、不要全目录可写、不要关闭沙盒、重试原动作（金渐层猫四宫格漫画）](/images/learn/50-permissions-ai-b.svg)
 
 ## 按症状排查
 

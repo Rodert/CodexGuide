@@ -5,7 +5,7 @@ description: 理解 Codex Cloud 的环境与任务，连接仓库、创建并发
 
 # Codex Cloud
 
-![Codex Cloud 使用习惯（金渐层猫讲解图）](/images/learn/16-cloud.svg)
+![云端任务：远程执行、本机休眠、并行跟进、结果审查（金渐层猫讲解图）](/images/learn/16-cloud-ai-a.svg)
 
 ## 适合谁 / 前置
 
@@ -20,7 +20,7 @@ Cloud 把任务放在远程环境中执行：每个任务有自己的工作区�
 - **环境（environment）**：可复用的准备好的设置，包括仓库、依赖、工具和访问设置；创建后要发布，之后的任务从发布好的环境启动。
 - **任务（task）**：一次具体对话，有自己的工作文件；改环境设置不会自动改变已在运行的任务。
 
-![本地还是 Cloud 对比图（金渐层猫讲解图）](/images/learn/16-cloud-local-vs-cloud.svg)
+![环境与任务：环境可复用、发布后启动，任务各独立、互不影响（金渐层猫讲解图）](/images/learn/16-cloud-ai-b.svg)
 
 <!-- MEDIA: screenshot | file: images/learn/16-cloud-task.png | capture: Cloud 中创建或查看任务状态的界面，隐藏仓库名称、组织信息和任务内容 -->
 

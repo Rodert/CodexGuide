@@ -5,7 +5,7 @@ description: 第一次让 Codex 改已有项目时可直接复制填写的模板
 
 # 第一次修改项目
 
-![第一次修改项目（金渐层猫讲解图）](/images/learn/40-first-task-template.svg)
+![第一次改项目：任务要小、结果易查、改文案样式、别大改架构（金渐层猫极简海报）](/images/learn/40-first-task-template-ai-a.svg)
 
 第一次让 Codex 修改已有项目，从范围小、结果容易检查的任务开始。例如改网页文案、调整按钮样式，而不是同时更换框架、目录和接口。
 
@@ -15,7 +15,7 @@ description: 第一次让 Codex 改已有项目时可直接复制填写的模板
 
 选对工作目录，查看已有修改，知道项目如何预览。真实项目最好先有可回退的版本；不要要求 Codex 自动覆盖别人的未提交内容。
 
-![任务大小先小后大对比（金渐层猫讲解图）](/images/learn/40-first-task-template-size.svg)
+![开始前确认：选对目录、查看已有修改、知道如何预览、先能回退（金渐层猫表情包贴纸图）](/images/learn/40-first-task-template-ai-b.svg)
 
 ## 每一项填什么
 

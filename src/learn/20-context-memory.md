@@ -5,7 +5,7 @@ description: 理解上下文不是永久记忆，学会把信息放对位置、�
 
 # 上下文与记忆
 
-![上下文与记忆放哪里（金渐层猫讲解图）](/images/learn/20-context-memory.svg)
+![上下文不是记忆：重要信息写进文件、以文件为准（金渐层猫白板讲解图）](/images/learn/20-context-memory-ai-a.svg)
 
 ## 适合谁 / 前置
 
@@ -30,7 +30,7 @@ description: 理解上下文不是永久记忆，学会把信息放对位置、�
 
 ## 什么信息放在哪里
 
-![信息放对位置（金渐层猫讲解图）](/images/learn/20-context-placement.svg)
+![信息放对位置：本次放任务、规范放文件、结论写文档、偏好放全局（金渐层猫思维导图）](/images/learn/20-context-memory-ai-b.svg)
 
 | 信息 | 合适的位置 |
 | --- | --- |

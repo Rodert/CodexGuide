@@ -5,11 +5,11 @@ description: VS Code 里 Codex 入口不见、读错项目或改完看不到结�
 
 # VS Code 问题
 
-![VS Code 问题排查（金渐层猫讲解图）](/images/learn/52-vscode.svg)
+![按症状排查：查扩展、查目录、查保存、查环境（金渐层猫四宫格漫画）](/images/learn/52-vscode-ai-a.svg)
 
 编辑器中的问题先检查扩展、工作区和运行环境。尤其在远程 SSH、容器或子系统中，编辑器界面和项目命令可能不在同一台主机上运行——界面看着正常，不代表命令跑在你以为的地方。
 
-![VS Code 先查三件事流程图（金渐层猫讲解图）](/images/learn/52-vscode-flow.svg)
+![先做只读测试：说明工作目录、解释文件关系、列出读取文件、不要修改文件（金渐层猫教授白板图）](/images/learn/52-vscode-ai-b.svg)
 
 ## 按症状排查
 

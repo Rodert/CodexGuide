@@ -5,7 +5,7 @@ description: 把重复工作流程写成可复用的 Skill：结构、存放位�
 
 # Skills
 
-![Skills：复用专门流程（金渐层猫讲解图）](/images/learn/23-skills.svg)
+![什么该做成技能：一次性要求写提示、长期规范放项目说明、重复流程做成技能（金渐层猫思维导图）](/images/learn/23-skills-ai-a.svg)
 
 Skill 是一份可复用的工作方法：把「这类任务怎么做」写成文件夹里的说明（还可以带脚本、参考资料和模板），以后遇到同类任务，Codex 按这套流程做，不必每次重新解释。
 
@@ -13,7 +13,7 @@ Skill 是一份可复用的工作方法：把「这类任务怎么做」写成�
 
 ## 一个 Skill 长什么样
 
-![Skill 文件夹结构（金渐层猫讲解图）](/images/learn/23-skills-structure.svg)
+![一个技能文件夹：主说明必填，脚本、参考资料、模板素材可选（金渐层猫科普卡通图）](/images/learn/23-skills-ai-b.svg)
 
 一个 Skill 就是一个文件夹，核心是 `SKILL.md`，文件头必须有 `name` 和 `description` 两个字段：
 

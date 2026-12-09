@@ -5,7 +5,7 @@ description: 可直接填写的项目 AGENTS.md 模板：真实命令、修改�
 
 # AGENTS.md 模板
 
-![AGENTS.md 模板结构（金渐层猫讲解图）](/images/learn/46-write-agents-md.svg)
+![AGENTS.md 模板结构：项目用途、目录与技术、运行与验证、修改约定、结果报告（金渐层猫思维导图）](/images/learn/46-write-agents-md-ai-a.svg)
 
 下面是一份适合小项目的模板。把方括号替换为项目实际信息，删除不适用项，再保存到项目约定的位置。不要保留猜测的命令。
 
@@ -44,8 +44,6 @@ description: 可直接填写的项目 AGENTS.md 模板：真实命令、修改�
 - 说明剩余问题，不用“已完成”掩盖限制。
 ```
 
-![AGENTS.md 可执行规则与愿望对比（金渐层猫讲解图）](/images/learn/46-write-agents-md-good.svg)
-
 ## 网页练习怎样填写
 
 入口写 `index.html`，样式写 `style.css`；启动方式写“浏览器打开 index.html”；没有自动化测试，就如实写明，并补充宽屏、窄屏和联系链接的手工检查。填好后大致是这样：
@@ -79,6 +77,8 @@ description: 可直接填写的项目 AGENTS.md 模板：真实命令、修改�
 ```
 
 ## 放到哪里、写完怎么验证
+
+![写完怎么验证：放项目根目录、新开任务概括约定、小任务验证遵循、命令变化同步更新（金渐层猫极简海报）](/images/learn/46-write-agents-md-ai-b.svg)
 
 
 1. 在个人网页目录里新建 `AGENTS.md`，与 `index.html` 放在同一层（项目根目录），文件名不要带 `.txt`。可以要求 Codex 只创建这份文件；不要把三反引号也保存到文件中，也不要留下根本不存在的 `npm test` 命令。

@@ -5,11 +5,11 @@ description: Codex 教程常用术语速查：任务与环境、改动与验证�
 
 # 术语表
 
-![术语表三类词（金渐层猫讲解图）](/images/learn/58-glossary.svg)
+![任务与环境术语思维导图（金渐层猫讲解图）](/images/learn/58-glossary-ai-a.svg)
 
 遇到陌生词时回来查，不需要先背完。优先记住工作目录、Diff 和验证，它们直接关系到你是否知道改了什么。
 
-![术语先分三类记（金渐层猫讲解图）](/images/learn/58-glossary-groups.svg)
+![改动与验证术语极简海报（金渐层猫讲解图）](/images/learn/58-glossary-ai-b.svg)
 
 ## 任务与环境
 

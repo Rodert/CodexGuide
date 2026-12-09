@@ -5,13 +5,13 @@ description: 审查已有改动时可直接复制填写的只读 Review 模板�
 
 # 代码 Review 模板
 
-![Review 模板要点（金渐层猫讲解图）](/images/learn/44-code-review-template.svg)
-
 这个模板用于检查已有改动，默认只读。先确定比较范围，否则 Codex 可能把整个项目的历史问题都列出来。
 
 > **和实战篇的分工：** [用 Codex 做代码 Review](./38-code-review.md) 带你完整审查一处真实改动；本篇是空白模板，以后审查任何改动时填空复用。
 
 ## 每一项填什么
+
+![Review 先定范围：审查范围、改动目标、重点模块、只读不改（金渐层猫四宫格漫画）](/images/learn/44-code-review-template-ai-a.svg)
 
 | 字段 | 填什么 | 例子 |
 | --- | --- | --- |
@@ -46,8 +46,6 @@ description: 审查已有改动时可直接复制填写的只读 Review 模板�
 没有发现问题时如实说明，不为凑数制造结论。
 ```
 
-![Review 模板使用顺序（金渐层猫讲解图）](/images/learn/44-code-review-template-use.svg)
-
 ## 填好的例子
 
 可以先按 [Review 实战](./38-code-review.md) 把练习页的联系链接改为 `#`，再发送下面这段。发送后先看报告，不让它边审查边修复。
@@ -77,6 +75,7 @@ description: 审查已有改动时可直接复制填写的只读 Review 模板�
 
 ## 收到报告之后怎么检查
 
+![报告先核证据：每条有依据、待确认要标注（金渐层猫表情包贴纸）](/images/learn/44-code-review-template-ai-b.svg)
 
 先复现高影响问题，再处理修复。若结论声称某函数会报错，可以要求给出最小输入和调用路径；若声称缺少测试，要说明哪种行为可能因此遗漏。
 

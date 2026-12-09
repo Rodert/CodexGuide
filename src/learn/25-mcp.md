@@ -5,21 +5,21 @@ description: MCP 是什么、两种连接方式、如何在桌面 App 或 config
 
 # MCP
 
-![MCP 三个角色（金渐层猫讲解图）](/images/learn/25-mcp.svg)
-
 MCP 是 Model Context Protocol（模型上下文协议）：一套连接约定，让 Codex 能通过统一方式调用外部工具和数据。例如某个 MCP 服务提供文档查询，另一个查询开发数据库。能做什么取决于服务实际提供的工具和你的授权——接入 MCP 不等于拥有所有能力。
 
 **适合谁 / 前置：** 想让 Codex 查外部文档、工单、数据库等系统的人。先看[插件目录](./24-plugins.md)：已有现成插件时优先装插件；没有、且服务方给了连接信息时，再按本章手动配置。
 
 ## 三个角色
 
-![MCP 连接架构（金渐层猫讲解图）](/images/learn/25-mcp-architecture.svg)
+![MCP 连接架构（金渐层猫讲解图）](/images/learn/25-mcp-ai-a.svg)
 
 - **客户端**：发起调用的 Codex 入口（桌面 App、CLI、IDE 扩展三者共用同一份 MCP 配置）。
 - **服务端**：提供查询或操作能力的程序，声明有哪些工具。
 - **授权**：决定能访问哪些数据、执行哪些动作。
 
 ## 两种连接方式
+
+![MCP 两种连接方式：STDIO 本地启动与 HTTP 远程访问（金渐层猫讲解图）](/images/learn/25-mcp-ai-b.svg)
 
 
 | 方式 | 怎么连 | 典型场景 |

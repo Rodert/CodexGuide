@@ -5,8 +5,6 @@ description: 安装官方 Codex IDE 扩展，在 VS Code 中打开项目文件�
 
 # VS Code 中使用 Codex
 
-![在 VS Code 里用 Codex（金渐层猫讲解图）](/images/learn/15-vscode.svg)
-
 ## 适合谁 / 前置
 
 适合主要在 VS Code 里读代码、改代码，希望文件、对话和改动对比都在同一窗口的读者。前置：已安装 VS Code、能登录的 Codex 账号、一个练习项目文件夹。第一次不要选最复杂的生产项目。
@@ -15,7 +13,7 @@ description: 安装官方 Codex IDE 扩展，在 VS Code 中打开项目文件�
 
 VS Code 的优势是上下文就在手边：打开的文件、选中的代码可以直接进入对话，改动能在代码旁边以 Diff 形式审查，不必在终端、文件管理器和浏览器之间来回切换。任务变大时，也可以从编辑器把工作交给云端（见下一章），本地先做快速迭代。
 
-![编辑器里给 Codex 的上下文（金渐层猫讲解图）](/images/learn/15-vscode-context.svg)
+![金渐层猫在玻璃拟态编辑器旁：打开的文件、选中的代码、旁边看差异、少来回切换](/images/learn/15-vscode-ai-a.svg)
 
 <!-- MEDIA: screenshot | file: images/learn/15-vscode-codex-panel.png | capture: VS Code 中的 Codex 入口或对话面板，隐藏真实仓库、文件内容和账号信息 -->
 
@@ -36,6 +34,8 @@ VS Code 的优势是上下文就在手边：打开的文件、选中的代码可
 2. 在左侧文件列表点开 `index.html`，确认是自己的网页。
 
 只打开单个文件时，Codex 看不到项目里其他文件的关系，容易答错。打开文件夹后，工作目录就是这个项目，范围清楚。
+
+![金渐层猫打开整个项目文件夹：看清文件关系、范围更清楚、回答更准确、先确认项目](/images/learn/15-vscode-ai-b.svg)
 
 ## 第三步：先只读，再小改（发给 Codex）
 

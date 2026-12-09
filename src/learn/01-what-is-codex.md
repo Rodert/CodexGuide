@@ -57,7 +57,7 @@ Codex 会结合项目中的实际文件和命令结果工作，而不只是根�
 
 ![Codex 的工作方式、四种使用入口及与 ChatGPT、Claude Code 的区别](/images/getting-started/01-codex-overview.png)
 
-![Codex 的 Agent 任务闭环（金渐层猫讲解图）](/images/learn/01-agent-loop.svg)
+![任务闭环：理解项目、修改代码、运行测试、你来检查（金渐层猫手绘信息图）](/images/learn/01-what-is-codex-ai-a.svg)
 
 ## 从回答问题到完成任务
 
@@ -116,7 +116,7 @@ Codex 可以通过不同入口使用，适合的场景各不相同。
 
 这种划分不是绝对的。具体可用能力会受你使用的产品入口、账号权限、项目设置和安全策略影响。
 
-![聊天式 AI 与 Codex Agent 的工作方式对比（金渐层猫讲解图）](/images/learn/01-chat-vs-agent.svg)
+![聊天与做事：一问一答、进入项目、修改文件、运行测试（金渐层猫四宫格漫画）](/images/learn/01-what-is-codex-ai-b.svg)
 
 ## Codex 和 Claude Code 有什么区别
 

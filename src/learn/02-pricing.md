@@ -5,7 +5,7 @@ description: 分清 ChatGPT 订阅额度、API 计费与第三方服务，判断
 
 # 订阅与计费
 
-![订阅与计费：先分清三件事（金渐层猫讲解图）](/images/learn/02-pricing.svg)
+![先分清三件事：订阅额度、API计费、第三方服务（金渐层猫蜡笔手账图）](/images/learn/02-pricing-ai-a.svg)
 
 ## 适合谁
 
@@ -27,7 +27,7 @@ description: 分清 ChatGPT 订阅额度、API 计费与第三方服务，判断
 
 API 账户适合把模型能力接入程序、自动化脚本或 CI 流程的场景。用 API key 登录时按 API 价格单独计费，不占用 ChatGPT 套餐额度；官方说明 API key 方式不包含 GitHub 代码审查、Slack 等云端功能。它的计费、密钥管理和可用能力与 ChatGPT 订阅并不是一回事：API 账户里有余额，不等于 ChatGPT 套餐额度充足，反过来也一样。不要把 API key 发到聊天记录、截图、代码仓库或公开文档中。
 
-![ChatGPT 订阅额度与 API 计费对比（金渐层猫讲解图）](/images/learn/02-subscription-vs-api.svg)
+![两本账别混：订阅看套餐、API看余额、密钥别外发、先别乱充值（金渐层猫贴纸图）](/images/learn/02-pricing-ai-b.svg)
 
 ### 3. 第三方模型或中转服务
 

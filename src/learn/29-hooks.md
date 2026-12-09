@@ -5,7 +5,7 @@ description: 区分项目说明、命令规则（Rules）和生命周期 Hooks�
 
 # Rules 与 Hooks
 
-![Rules 与 Hooks（金渐层猫讲解图）](/images/learn/29-hooks.svg)
+![三层约束别混淆：项目说明、Rules 与 Hooks 的区别（金渐层猫教授白板图）](/images/learn/29-hooks-ai-a.svg)
 
 Rules 和 Hooks 都是「由程序执行的约束」，和写给 AI 看的说明不同。先分清三层，才不会把一句要求误当成技术保障。
 
@@ -45,7 +45,7 @@ codex execpolicy check --pretty --rules ~/.codex/rules/default.rules -- gh pr vi
 
 ## Hooks：在事件发生时跑脚本
 
-![Hooks 触发时机示例（金渐层猫讲解图）](/images/learn/29-hooks-events.svg)
+![Hooks 何时触发：会话开始、工具执行前、工具执行后与一轮结束（金渐层猫思维导图）](/images/learn/29-hooks-ai-b.svg)
 
 Hooks 在会话生命周期节点运行你的脚本或 MCP 工具，例如 `SessionStart`（会话开始）、`PreToolUse`（工具执行前）、`PostToolUse`（工具执行后）、`Stop`（一轮结束）。配置文件放 `~/.codex/hooks.json`（用户级）或受信任项目的 `.codex/hooks.json`，也可以在 `config.toml` 里内联 `[hooks]`；同一层两种写法不要混用。
 

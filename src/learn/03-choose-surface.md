@@ -5,8 +5,6 @@ description: 桌面 App、CLI、VS Code 与 Cloud 四个 Codex 入口分别适�
 
 # 选择使用方式
 
-![四个入口怎么选（金渐层猫讲解图）](/images/learn/03-choose-surface.svg)
-
 ## 适合谁
 
 知道 Codex 可以从多个入口使用，但不知道第一次应该打开哪个入口的读者。
@@ -18,6 +16,8 @@ description: 桌面 App、CLI、VS Code 与 Cloud 四个 Codex 入口分别适�
 <!-- MEDIA: diagram | file: images/getting-started/03-codex-surfaces.png | capture: 四个入口的选择图：桌面 App、CLI、VS Code、Cloud，分别连接对应的典型使用场景 -->
 
 ## 四个入口怎么理解
+
+![四个入口怎么选：桌面应用、终端命令、编辑器内与云端远程（金渐层猫手绘信息图）](/images/learn/03-choose-surface-ai-a.svg)
 
 ### 桌面 App：第一次体验最直观
 
@@ -59,9 +59,9 @@ Cloud 适合把任务交给远程环境执行、跟进任务状态或处理与�
 - 想把本地工作和远程任务分开。
 - 已经理解项目、权限和结果验证的基本流程。
 
-![本地入口与 Cloud 的区别（金渐层猫讲解图）](/images/learn/03-local-vs-cloud.svg)
-
 ## 第一次怎么选
+
+![第一次这样选：先用桌面、再学终端、按需云端、只选一个（金渐层猫四宫格漫画）](/images/learn/03-choose-surface-ai-b.svg)
 
 
 如果你完全没有使用经验，按下面的顺序即可：

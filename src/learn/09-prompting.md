@@ -5,7 +5,7 @@ description: 用目标、范围、限制、验收四部分把需求说清楚，�
 
 # 怎样提需求
 
-![一条好任务包含什么（金渐层猫讲解图）](/images/learn/09-prompting.svg)
+![金渐层猫四宫格漫画讲解怎样提需求：目标明确、范围划清、限制说清、验收定好](/images/learn/09-prompting-ai-a.svg)
 
 ## 先说结论
 
@@ -19,7 +19,7 @@ description: 用目标、范围、限制、验收四部分把需求说清楚，�
 
 ## 一条好任务包含什么
 
-![一条可执行任务的四部分（金渐层猫讲解图）](/images/learn/09-brief-anatomy.svg)
+![金渐层猫表情包贴纸图：好任务四部分为目标、范围、限制、验收](/images/learn/09-prompting-ai-b.svg)
 
 ### 目标
 

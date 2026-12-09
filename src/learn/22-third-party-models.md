@@ -5,7 +5,7 @@ description: 判断第三方模型能否接入 Codex 的关键是 Responses API 
 
 # DeepSeek 与第三方模型
 
-![第三方模型接入先看协议（金渐层猫讲解图）](/images/learn/22-third-party-models.svg)
+![接入先看协议：只支持一种协议，聊天兼容不等于能接入（金渐层猫教授白板图）](/images/learn/22-third-party-models-ai-a.svg)
 
 ## 适合谁 / 前置
 
@@ -37,7 +37,7 @@ Codex 自定义 provider 的 `wire_api` 目前只支持 `"responses"`（见 [con
 
 无论哪条路径，都先确认三件事：协议是否真的是 Responses、工具调用与流式是否完整、计费与数据去向是否清楚。「某服务支持兼容接口」不能单独证明它支持 Codex 的完整工作流程；模型调用、文件工具、云端任务和产品账户权限，也不能视为同一件事。
 
-![接入第三方前先核对三件事流程图（金渐层猫讲解图）](/images/learn/22-third-party-protocol-check.svg)
+![三条可行路径：选对协议的服务、加协议转换层、用本地模型（金渐层猫等距微缩图）](/images/learn/22-third-party-models-ai-b.svg)
 
 ## 接入前自查（完成检查）
 

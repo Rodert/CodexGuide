@@ -5,11 +5,11 @@ description: 按阶段准备编辑、预览、版本与运行时工具，并用�
 
 # 推荐工具与资源
 
-![推荐工具按阶段补（金渐层猫讲解图）](/images/learn/59-resources.svg)
+![先备基础工具蜡笔手账图（金渐层猫讲解图）](/images/learn/59-resources-ai-a.svg)
 
 初学时不需要一次装齐所有工具。先准备能编辑、预览和保存版本的基础环境，需要处理具体问题时再补充。工具越多，出问题时要排查的层也越多。
 
-![工具按阶段补（金渐层猫讲解图）](/images/learn/59-resources-stages.svg)
+![安装前先检查复古海报（金渐层猫讲解图）](/images/learn/59-resources-ai-b.svg)
 
 ## 第一阶段：做出并检查作品
 

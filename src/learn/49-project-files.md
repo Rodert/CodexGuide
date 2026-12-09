@@ -5,11 +5,11 @@ description: Codex 说改好了却看不到时，按工作目录、完整路径�
 
 # 项目与文件问题
 
-![文件到底在哪里（金渐层猫讲解图）](/images/learn/49-project-files.svg)
+![改好了却看不到：先查目录、对完整路径、别急着重生成（金渐层猫讲解图）](/images/learn/49-project-files-ai-a.svg)
 
 “Codex 说改好了，但我看不到”，先查目录和保存位置，不要立刻要求重新生成整个项目。多数情况是文件在另一个副本里，或预览打开的不是你以为的那份。
 
-![文件找不到先对路径流程图（金渐层猫讲解图）](/images/learn/49-project-files-flow.svg)
+![先对路径再刷新：工作目录、完整路径、预览指向三处一致（金渐层猫讲解图）](/images/learn/49-project-files-ai-b.svg)
 
 ## 按症状排查
 

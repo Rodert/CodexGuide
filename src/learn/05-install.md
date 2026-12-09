@@ -5,13 +5,13 @@ description: 从官方入口安装桌面应用、登录账号并进入 Codex，�
 
 # 安装桌面 App
 
-![安装桌面 App（金渐层猫讲解图）](/images/learn/05-install.svg)
-
 ## 适合谁
 
 已经准备好练习文件夹，现在需要进入 Codex 桌面 App 的读者。
 
 ## 开始前
+
+![安全下载检查：只认官方、核对系统、不外发密码、慎授权限（金渐层猫蜡笔手账图）](/images/learn/05-install-ai-a.svg)
 
 确认你有可登录 Codex 的账号，并已建好上一课的练习文件夹。下载入口、可用计划和系统要求可能会变化，请先查看 OpenAI 官方页面。官方现在的桌面入口是 ChatGPT 桌面应用，登录后在其中选择 Codex；它提供 macOS、Windows 与 Linux 版本（最后核对：2026-12-09，见文末官方链接）。只从官方页面或系统应用商店下载，不要用第三方下载站的安装包。
 
@@ -22,7 +22,7 @@ description: 从官方入口安装桌面应用、登录账号并进入 Codex，�
 3. 启动应用，按登录提示操作；如果跳到浏览器，在官方授权页面完成登录后返回应用。不要把验证码或授权链接发给任何人。
 4. 登录后在应用中选择 Codex，核对当前账户，找到新建项目或任务的入口。此时先不发修改指令，下一课再选择练习目录。
 
-![安装与登录流程（金渐层猫讲解图）](/images/learn/05-install-flow.svg)
+![安装登录四步：官方下载、安装应用、登录账号、进入工作台（金渐层猫手绘信息图）](/images/learn/05-install-ai-b.svg)
 
 <!-- MEDIA: screenshot | file: images/getting-started/05-codex-app-sign-in.png | capture: Codex 桌面 App 的登录或新建项目入口，不包含账号邮箱和个人信息 -->
 

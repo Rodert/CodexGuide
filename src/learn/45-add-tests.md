@@ -5,7 +5,7 @@ description: 为函数或模块补充有意义测试的模板，含 JavaScript �
 
 # 补测试模板
 
-![补测试补什么（金渐层猫讲解图）](/images/learn/45-add-tests.svg)
+![补测试补什么：函数或模块、关键行为、边界与错误、兼容要求（金渐层猫手绘信息图）](/images/learn/45-add-tests-ai-a.svg)
 
 测试的价值是发现行为错误，不是让测试文件数量增加。先确认项目使用什么测试工具，再围绕输入、输出和边界补齐缺口。
 
@@ -36,9 +36,9 @@ description: 为函数或模块补充有意义测试的模板，含 JavaScript �
 如果项目没有测试框架，先给出最小方案和引入成本。
 ```
 
-![补测试的顺序（金渐层猫讲解图）](/images/learn/45-add-tests-flow.svg)
-
 ## 跟练：给练习包补四条用例
+
+![补四条用例：空数组都是零、全部完成、只有布尔 true 算完成、统计不改变输入（金渐层猫表情包贴纸图）](/images/learn/45-add-tests-ai-b.svg)
 
 先做一个无需第三方测试框架的练习。下载 [JavaScript 练习包](/examples/js-practice.zip)，解压到独立目录；从 [Node.js 官网](https://nodejs.org/) 安装 22 或更高版本。在该目录**打开终端**，先运行 `node --version`，再运行 `npm test`。初始预期为 1 个通过、0 个失败，且无需安装依赖。
 

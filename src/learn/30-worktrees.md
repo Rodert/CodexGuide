@@ -5,7 +5,7 @@ description: 用 Git worktree 在同一仓库并行多个工作目录：在桌�
 
 # Worktrees
 
-![Worktrees 隔离什么（金渐层猫讲解图）](/images/learn/30-worktrees.svg)
+![一个仓库、多个目录并行工作（金渐层猫等距微缩图）](/images/learn/30-worktrees-ai-a.svg)
 
 Git worktree 让同一个仓库拥有多个工作目录。例如一个目录修 Bug，另一个目录尝试新布局，各自处于不同分支，不必反复切换同一个目录。Codex 用它让多个对话在同一项目里并行工作、互不干扰。
 
@@ -13,7 +13,7 @@ Git worktree 让同一个仓库拥有多个工作目录。例如一个目录修 
 
 ## 概念：Local、Worktree、Handoff
 
-![一个仓库多个工作目录（金渐层猫讲解图）](/images/learn/30-worktrees-layout.svg)
+![Local 与 Worktree 交接：Handoff 连代码一起移动（金渐层猫科普卡通图）](/images/learn/30-worktrees-ai-b.svg)
 
 - **Local**：你原来的仓库目录，相当于前台。
 - **Worktree**：从 Local 派生的第二个工作目录，文件是独立副本，但与原仓库共享提交、分支等元数据，相当于后台。

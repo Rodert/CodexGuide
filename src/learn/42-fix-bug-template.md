@@ -5,7 +5,7 @@ description: 遇到报错时可直接复制填写的模板：环境、复现步�
 
 # 修复报错模板
 
-![修复报错模板填什么（金渐层猫讲解图）](/images/learn/42-fix-bug-template.svg)
+![填好四项：环境步骤、预期实际、错误信息、近期变化（金渐层猫手绘信息图）](/images/learn/42-fix-bug-template-ai-a.svg)
 
 报错信息只是线索，能稳定复现的步骤更有用。先整理“如何触发、预期是什么、实际是什么”，再让 Codex 排查。
 
@@ -44,7 +44,7 @@ description: 遇到报错时可直接复制填写的模板：环境、复现步�
 5. 总结原因、改动位置、验证结果和剩余问题。
 ```
 
-![修 bug 模板填写顺序（金渐层猫讲解图）](/images/learn/42-fix-bug-template-fill.svg)
+![先复现，再修复：核对证据、最小修复、回归测试、重跑检查（金渐层猫表情包贴纸）](/images/learn/42-fix-bug-template-ai-b.svg)
 
 ## 填好的例子
 

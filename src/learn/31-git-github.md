@@ -5,15 +5,13 @@ description: Git 本地版本管理与 GitHub 远程协作：暂存、提交、�
 
 # Git 与 GitHub
 
-![Git 与 GitHub 四个词（金渐层猫讲解图）](/images/learn/31-git-github.svg)
-
 Git 用于记录文件版本，GitHub 是托管仓库和协作的平台。先在本地保存版本，再决定是否上传；二者不是同一个操作。
 
 **适合谁 / 前置：** 已经做出了练习项目、想保存版本并能回退的人。前置：本机装好 Git；要推送到 GitHub 还需要 GitHub 账号。本章命令都在项目目录的终端运行，不是发到 Codex 聊天框。
 
 ## 先记住四个词
 
-![从改动到远程的四步（金渐层猫讲解图）](/images/learn/31-git-flow.svg)
+![Git 四个词：工作区正在编辑、暂存选出改动、提交本地记录、推送上传远程（金渐层猫教授白板图）](/images/learn/31-git-github-ai-a.svg)
 
 | 名称 | 含义 |
 | --- | --- |
@@ -47,6 +45,7 @@ git config user.email "你的提交邮箱"
 
 ## 分支与 PR
 
+![分支与 PR：main 保持稳定、功能分支做新功能、PR 请人审查、通过后合并（金渐层猫等距微缩图）](/images/learn/31-git-github-ai-b.svg)
 
 Branch（分支）组织不同开发路线：`main` 保持稳定，新功能在功能分支上做。PR（Pull Request，合并请求）把一组提交交给别人审查，审查通过后合并。注意：Push 不等于合并，也不一定等于网站部署完成。
 
